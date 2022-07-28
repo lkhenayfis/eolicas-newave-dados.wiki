@@ -17,7 +17,7 @@ Tabela contendo informações descritivas dos parques eólicos sendo considerado
 | ... | ... | ... | ... | ... | ... | ... | ... | ... |
 | 1002 | SCECBO | CAMPO BELO | 10.5 | 2011-11-15 | -26.6124 | -51.7402 | FALSE | S |
 
-Os tipos e formato de dado em cada coluna são autoexplicativos. A coluna *coordenadas_aproximadas* existe para indicar se o par (latitude,longitude) representa a localização exata da usina ou não, pois em determinados casos usinas planejadas ainda não possuem cadastro de localização geográfica. Esta informação permite que o programa identifique tais casos e lide com eles adequadamente (esta diferenciação está descrita na página **Arquivo de configuração**).
+Os tipos e formato de dado em cada coluna são autoexplicativos. A coluna *coordenadas_aproximadas* existe para indicar se o par (latitude,longitude) representa a localização exata da usina ou não, pois em determinados casos usinas planejadas ainda não possuem cadastro de localização geográfica. Esta informação permite que o programa identifique tais casos e lide com eles adequadamente (esta diferenciação está descrita na página [Arquivo de configuração](https://github.com/lkhenayfis/eolicas-newave-dados/wiki/Arquivo-de-configuração)).
 
 ### geracao.csv
 
